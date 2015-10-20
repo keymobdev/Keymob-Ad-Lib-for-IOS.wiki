@@ -9,3 +9,9 @@ Undefined symbols for architecture arm64:
 ld: symbol(s) not found for architecture arm64
 **Solution:**delete inmobi folder.inmobi reqired ios 9,so,if you are compile with old version ios sdk,you will get this error.
 
+# 2.does not contain bitcode
+ld: '/Users/shuzhenguo/Downloads/Keymob-Ad-Lib-for-IOS-master/keymobsdk/plugins/Baidu/libBaiduAdapter.a(BaiduMobAdAjaxAgent.o)' does not contain bitcode. You must rebuild it with bitcode enabled (Xcode setting ENABLE_BITCODE), obtain an updated library from the vendor, or disable bitcode for this target. for architecture armv7
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+**Solution:** disable bitcode,caused by baidu platform not contains bitcode
+![](https://github.com/keymobdev/Keymob-Ad-Lib-for-IOS/blob/master/bitcode.jpg)
