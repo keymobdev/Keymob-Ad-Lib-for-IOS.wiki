@@ -18,6 +18,7 @@ clang: error: linker command failed with exit code 1 (use -v to see invocation)
 
 # 3. no ad on ios 9 device
 ios 9 allow https only default,so you need http.
+
 **Solution:** enable http
 ![](https://github.com/keymobdev/Keymob-Ad-Lib-for-IOS/blob/master/httprequest.jpg)
 
@@ -28,6 +29,7 @@ log show not support Admob or not support Inmobi ,but I have add Admob foler to 
 
 # 5. All works well on simulator iphone 5s  ,but fail on simulator iphone 4s
 when run on simulator iphone 4s ,show log not support Admob and Inmobi that you have add to project.
+
 **Solution:** upgrade ios sdk and adapter,old version not contains i386 code.
 
 # 6. app crash when show banner in cocos2dx app and show error 
@@ -39,5 +41,5 @@ add [super layoutSubviews] in method layoutSubviews or file CCEAGLView-ios.mm
 # 7. Dumplicate symbol xxxx libInmobiAdapter.a
 ![](https://github.com/keymobdev/keymobdev.github.io/blob/master/error/dumplicatecode.jpg)
 
-** Solution: **
+**Solution:**
 remove libInmobiAdapter.a from other linker flag force_load
