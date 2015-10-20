@@ -1,2 +1,4 @@
-Welcome to the Keymob-Ad-Lib-for-IOS wiki!
-http://keymobdev.github.io
+Home
+
+1.Common Error and solution
+https://github.com/keymobdev/Keymob-Ad-Lib-for-IOS/wiki/Common-Error-and-Solutions
