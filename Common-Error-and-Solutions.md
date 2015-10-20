@@ -15,3 +15,13 @@ clang: error: linker command failed with exit code 1 (use -v to see invocation)
 
 **Solution:** disable bitcode,caused by baidu platform not contains bitcode
 ![](https://github.com/keymobdev/Keymob-Ad-Lib-for-IOS/blob/master/bitcode.jpg)
+
+# 3. no ad on ios 9 device
+ios 9 allow https only default,so you need http.
+**Solution:** enable http
+![](https://github.com/keymobdev/Keymob-Ad-Lib-for-IOS/blob/master/httprequest.jpg)
+
+# 4. add keymob sdk folder to project but no ad shown
+log show not support Admob or not support Inmobi ,but I have add Admob foler to project.
+**Solution:**
+![](https://github.com/keymobdev/Keymob-Ad-Lib-for-IOS/blob/master/otherlinker.jpg)
