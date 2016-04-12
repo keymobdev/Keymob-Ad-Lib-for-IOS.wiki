@@ -47,4 +47,5 @@ remove libInmobiAdapter.a from other linker flag force_load
 # 8. undefine symbol xxxx
 
 **Solution:** make sure you have add all frameworkds 
+
 ![](https://github.com/keymobdev/Keymob-Ad-Lib-for-IOS/blob/master/framework.jpg)
